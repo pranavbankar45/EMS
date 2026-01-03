@@ -4,7 +4,7 @@ import EmployeeDashbaord from './components/Dashboard/EmployeeDashbaord'
 // import LOG from './components/Auth/LOG'
 const App = () => {
   return (
-    <div> 
+    <div className='inline-block'> 
       <Login />
       <EmployeeDashbaord />
     </div>

@@ -12,7 +12,7 @@ const Login = () => {
 
   return (
     <div className="flex h-screen w-screen items-center justify-center">
-      <div className="border-2 border-emerald-500 p-20 rounded-lg">
+      <div className="border-2 border-emerald-500 p-4 rounded-lg">
         <form
           onSubmit={submitHandler}
           className="flex flex-col items-center gap-5"
@@ -56,7 +56,7 @@ const Login = () => {
           <button
             className="
               w-64
-              py-3
+              p-2
               rounded-full
               bg-emerald-500
               text-black text-lg
