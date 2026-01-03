@@ -3,7 +3,7 @@ import Header from '../Other/Header'
 
 const EmployeeDashboard = () => {
   return (
-    <div className="p-10 bg-[#1C1C1C] min-h-screen">
+    <div className="fixed top-0 bg-[#1C1C1C] w-screen">
       <Header />
     </div>
   )
